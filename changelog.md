@@ -1,3 +1,16 @@
+# Version 26.4
+
+### Adapters
+
+Created the adapter for Minecraft 26.4.
+The `adaptive` adapter is having some issues.
+
+### BiomeTP
+
+Added the ice caves icon in BiomeTP,
+and added the 'generated_in_below_zero_retrogen', 'spawns_cold_variants_underground' and 'is_cave' icon for these biome presets.
+
+
 # Version 26.3
 
 ### Docs

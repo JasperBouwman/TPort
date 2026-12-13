@@ -352,6 +352,7 @@ public class BiomeTP extends SubCommand {
             case "PALE_GARDEN" -> "PALE_OAK_LOG";
             case "SULFUR_CAVES" -> "SULFUR";
             case "DAPPLED_FOREST" -> "POPLAR_LOG";
+            case "ICE_CAVES" -> "PACKED_ICE";
             
             default -> "DIAMOND_BLOCK";
         };

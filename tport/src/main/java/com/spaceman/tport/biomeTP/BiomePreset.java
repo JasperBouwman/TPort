@@ -244,6 +244,9 @@ public record BiomePreset(String name, List<String> biomes, boolean whitelist, M
             case "spawns_warm_variant_farm_animals" -> "COW_SPAWN_EGG";
             case "spawns_cold_variant_farm_animals" -> "CHICKEN_SPAWN_EGG";
             case "spawns_coral_variant_zombie_nautilus" -> "NAUTILUS_SPAWN_EGG";
+            case "generated_in_below_zero_retrogen" -> "DEEPSLATE";
+            case "spawns_cold_variants_underground" -> "PACKED_ICE";
+            case "is_cave" -> "ICE_BLOCK";
             
             default -> "DIAMOND_BLOCK";
         };

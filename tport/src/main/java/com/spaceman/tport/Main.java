@@ -311,6 +311,7 @@ public class Main extends JavaPlugin {
         Adapter.registerAdapter("26.1.2", "com.spaceman.tport.adapters.V26_1_Adapter");
         Adapter.registerAdapter("26.2", "com.spaceman.tport.adapters.V26_1_Adapter");
         Adapter.registerAdapter("26.3", "com.spaceman.tport.adapters.V26_3_Adapter");
+        Adapter.registerAdapter("26.4", "com.spaceman.tport.adapters.V26_4_Adapter");
         
         ConfigurationSerialization.registerClass(ColorTheme.class, "ColorTheme");
         ConfigurationSerialization.registerClass(TPort.class, "TPort");
